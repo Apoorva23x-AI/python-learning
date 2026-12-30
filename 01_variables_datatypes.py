@@ -1,4 +1,6 @@
+# Topic: Variables and Data Types
 # Variable: a name used to store a value.
+# Data type: tells what kind of value a variable holds.
 name = "Apoorva"
 branch = "B.Tech CSE"
 cgpa = 8.0
