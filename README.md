@@ -1,2 +1,11 @@
-# python-learning
-My Python learning journey: concepts and practice programs, from basics to OOP and APIs
+# Python Practice
+## Topics
+- [ ] Variables and Data Types
+- [ ] Operators
+- [ ] Control Statements
+- [ ] Strings
+- [ ] List, Tuple, Set, Dictionary
+- [ ] Functions
+- [ ] File and Exception Handling
+- [ ] OOP
+- [ ] Modules and APIs
