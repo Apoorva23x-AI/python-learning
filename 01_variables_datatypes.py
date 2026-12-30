@@ -1,3 +1,4 @@
+# Variable: a name used to store a value.
 name = "Apoorva"
 branch = "B.Tech CSE"
 cgpa = 8.0
