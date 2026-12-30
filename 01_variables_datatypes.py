@@ -1,5 +1,5 @@
 name = "Apoorva"
-branch = "B.tech CSE"
+branch = "B.Tech CSE"
 cgpa = 8.0
 grad_year = 2027
 
