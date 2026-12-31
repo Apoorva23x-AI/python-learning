@@ -28,6 +28,12 @@ for i in range(1, n + 1):
 print("Sum:", total)
 
 # Q3: Print even numbers from 1 to 20
-
+for i in range(1, 21):
+    if i % 2 == 0:
+        print(i)
 
 # Q4: Print a countdown from 10 to 1 using a while loop
+count = 10
+while count >= 1:
+    print(count)
+    count -= 1
