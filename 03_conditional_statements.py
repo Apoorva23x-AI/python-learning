@@ -1,4 +1,4 @@
-"""# Topic: Control Statements
+# Topic: Control Statements
 # Control statement: controls the order in which code runs.
 
 # if-elif-else: runs a block based on a condition.
@@ -37,7 +37,7 @@ if a >= b and a >= c:
 elif b >= a and b >= c:
     print("Largest:", b)
 else:
-    print("Largest:", c)"""
+    print("Largest:", c)
 
 # match-case: compares one value against several patterns.
 day = int(input("Enter day number (1-7): "))
@@ -49,8 +49,31 @@ match day:
         print("Tuesday")
     case 3:
         print("Wednesday")
+    case 4:
+        print("Thursday")
+    case 5:
+        print("Friday")
     case 6 | 7:            # | means "or"
         print("Weekend")
     case _:                # default, like else
-        print("Some other day")
+        print("Invalid day number")
 
+# Q4: Simple calculator using match-case
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
+op = input("Enter operator (+, -, *, /): ")
+
+match op:
+    case "+":
+        print("Result:", num1 + num2)
+    case "-":
+        print("Result:", num1 - num2)
+    case "*":
+        print("Result:", num1 * num2)
+    case "/":
+        if num2 == 0:
+            print("Cannot divide by zero")
+        else:
+            print("Result:", num1 / num2)
+    case _:
+        print("Invalid operator")
